@@ -1,0 +1,5 @@
+# cat=Settings; type=boolean; label= Display hidden media files in preview
+displayHiddenMedia = 0
+
+# cat=Settings; type=int+; label= Max height of media
+maxHeight = 200

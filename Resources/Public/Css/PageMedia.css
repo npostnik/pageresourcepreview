@@ -1,0 +1,18 @@
+.pageresourcepreview {
+    margin: 1rem 0;
+    padding: 1rem;
+    border-radius: var(--pagemodule-grid-border-radius);
+    border: 1px dotted var(--pagemodule-grid-border-color);
+    background-color: #eee;
+}
+
+.pageresourcepreview-file {
+}
+
+.pageresourcepreview-file img {
+    max-width: 100%;
+}
+
+.pageresourcepreview-file--hidden {
+    opacity: 0.4;
+}

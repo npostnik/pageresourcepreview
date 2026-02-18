@@ -1,0 +1,15 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  Npostnik\Pageresourcepreview\:
+    resource: '../Classes/*'
+
+  Npostnik\Pageresourcepreview\EventListener\PageResourcePreviewListener:
+    public: true
+    tags:
+      - name: event.listener
+        identifier: 'pageresourcepreview/before-section-markup-generated'
+        event: TYPO3\CMS\Backend\Controller\Event\ModifyPageLayoutContentEvent
